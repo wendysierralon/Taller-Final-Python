@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/static/style.css" />
+    <title>Cellphone List</title>
+  </head>
+  <body>
+    <h1>Welcome to the stock system</h1>
+    <section>
+      <h2>Cellphone list</h2>
+      <ul id="Cel-list"></ul>
+      <h3>Add new cellphone</h3>
+      <form id="form-celulares">
+        <input type="text" id="id" placeholder="ID" required />
+        <input type="text" id="marca" placeholder="Marca" required />
+        <input type="number" id="precio" placeholder="Precio" required />
+        <button type="submit">Add</button>
+      </form>
+    </section>
+    <hr />
+    <section>
+      <h2>Client list</h2>
+      <ul id="client-list"></ul>
+      <h3>Add new client</h3>
+      <form id="form-clients">
+        <input type="text" id="id-client" placeholder="ID" required />
+        <input type="text" id="nombre-client" placeholder="Nombre" required />
+        <input
+          type="text"
+          id="telefono-client"
+          placeholder="Teléfono"
+          required
+        />
+        <button type="submit">Add</button>
+      </form>
+    </section>
+    <hr />
+    <section>
+      <h2>Supplier list</h2>
+      <ul id="supplier-list"></ul>
+      <h3>Add new Supplier</h3>
+      <form id="form-supplier">
+        <input type="text" id="id-supplier" placeholder="ID" required />
+        <input type="text" id="nombre-supplier" placeholder="Nombre" required />
+        <input
+          typer="text"
+          id="telefono-supplier"
+          placeholder="Teléfono"
+          required
+        />
+        <button type="submit">Add</button>
+      </form>
+    </section>
+    <script src="/static/script.js"></script>
+  </body>
+</html>
